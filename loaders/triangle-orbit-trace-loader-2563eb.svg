@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <polygon points="12,3.2 21,19.2 3,19.2" stroke="#2563EB" stroke-opacity="0.18" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="12,3.2 21,19.2 3,19.2" pathLength="100" stroke="#2563EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="32 68">
+    <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="1.25s" repeatCount="indefinite"/>
+  </polygon>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <line x1="2.5" y1="19.5" x2="21.5" y2="19.5" stroke="#2563EB" stroke-opacity="0.3" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="3" y="13" width="2.2" height="5" rx="0.8" fill="#2563EB"><animate attributeName="y" values="14;9;14" dur="1.1s" begin="0s" repeatCount="indefinite"/><animate attributeName="height" values="4;9;4" dur="1.1s" begin="0s" repeatCount="indefinite"/></rect>
+  <rect x="6.4" y="10" width="2.2" height="8" rx="0.8" fill="#2563EB"><animate attributeName="y" values="13;6;13" dur="1.1s" begin="0.14s" repeatCount="indefinite"/><animate attributeName="height" values="5;12;5" dur="1.1s" begin="0.14s" repeatCount="indefinite"/></rect>
+  <rect x="9.8" y="12" width="2.2" height="6" rx="0.8" fill="#2563EB"><animate attributeName="y" values="14;8;14" dur="1.1s" begin="0.28s" repeatCount="indefinite"/><animate attributeName="height" values="4;10;4" dur="1.1s" begin="0.28s" repeatCount="indefinite"/></rect>
+  <rect x="13.2" y="8" width="2.2" height="10" rx="0.8" fill="#2563EB"><animate attributeName="y" values="12;5;12" dur="1.1s" begin="0.42s" repeatCount="indefinite"/><animate attributeName="height" values="6;13;6" dur="1.1s" begin="0.42s" repeatCount="indefinite"/></rect>
+  <rect x="16.6" y="11" width="2.2" height="7" rx="0.8" fill="#2563EB"><animate attributeName="y" values="13;7;13" dur="1.1s" begin="0.56s" repeatCount="indefinite"/><animate attributeName="height" values="5;11;5" dur="1.1s" begin="0.56s" repeatCount="indefinite"/></rect>
+  <rect x="20" y="9" width="2.2" height="9" rx="0.8" fill="#2563EB"><animate attributeName="y" values="12;6;12" dur="1.1s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="height" values="6;12;6" dur="1.1s" begin="0.7s" repeatCount="indefinite"/></rect>
+</svg>

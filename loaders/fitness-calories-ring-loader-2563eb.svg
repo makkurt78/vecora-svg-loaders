@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <circle cx="12" cy="12" r="9.2" stroke="#2563EB" stroke-opacity="0.16" stroke-width="2.2"/>
+  <circle cx="12" cy="12" r="9.2" pathLength="100" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="100 100" transform="rotate(-90 12 12)">
+    <animate attributeName="stroke-dashoffset" values="90;15;90" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="12" cy="12" r="5.6" stroke="#2563EB" stroke-opacity="0.16" stroke-width="2.2"/>
+  <circle cx="12" cy="12" r="5.6" pathLength="100" stroke="#2563EB" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="100 100" transform="rotate(-90 12 12)">
+    <animate attributeName="stroke-dashoffset" values="85;25;85" dur="1.7s" begin="0.25s" repeatCount="indefinite"/>
+  </circle>
+</svg>

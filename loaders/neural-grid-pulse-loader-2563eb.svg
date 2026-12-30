@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <rect x="3.5" y="3.5" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0s" repeatCount="indefinite"/></rect>
+  <rect x="9.8" y="3.5" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></rect>
+  <rect x="16.1" y="3.5" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0s" repeatCount="indefinite"/></rect>
+  <rect x="3.5" y="9.8" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></rect>
+  <rect x="9.8" y="9.8" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></rect>
+  <rect x="16.1" y="9.8" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></rect>
+  <rect x="3.5" y="16.1" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0s" repeatCount="indefinite"/></rect>
+  <rect x="9.8" y="16.1" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></rect>
+  <rect x="16.1" y="16.1" width="4.4" height="4.4" rx="1" fill="#2563EB"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0s" repeatCount="indefinite"/></rect>
+</svg>

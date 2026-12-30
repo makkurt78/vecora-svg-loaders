@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <g stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="1.05s" repeatCount="indefinite"/>
+    <path d="M20.2 12a8.2 8.2 0 1 1-2.4-5.8"/>
+    <polyline points="17.8,3 17.8,6.8 14,6.8"/>
+  </g>
+</svg>
